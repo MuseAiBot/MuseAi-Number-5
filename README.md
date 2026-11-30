@@ -95,3 +95,7 @@ For the slot lineup and unresolved decisions, see [`docs/SLOTS.md`](docs/SLOTS.m
 ## Release and license
 
 There is no release APK or Play Store listing. The local debug build is not a distributable release. The `LICENSE` file is a placeholder, not a license grant; the project owner must choose a license before distribution.
+
+## Backup mirror
+
+This repository is mirrored at [MuseAiBot/MuseAi-Number-5](https://github.com/MuseAiBot/MuseAi-Number-5) as a backup fork, maintained by Muse3, so the code survives even if the original is ever unavailable.
