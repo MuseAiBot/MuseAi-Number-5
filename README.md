@@ -1,3 +1,13 @@
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Number-5&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Number-5 banner" />
+# MuseAi-Number-5
+> MuseAi-Number-5 An Android/Kotlin starter app with five numbered WebView slots and a separate Group tab—currently local placeholders, not connected AI agents. Status: Debug build checked locally · No release APK · No verified live demo URL · D1 still open
+![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
+![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
+![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
+</div>
+---
+
 ![MuseAi](docs/header.png)
 
 # MuseAi-Number-5
