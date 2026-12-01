@@ -1,3 +1,5 @@
+![MuseAi](docs/header.png)
+
 # MuseAi-Number-5
 
 An Android/Kotlin app with five numbered Muse.ai WebView tabs and a separate Group tab. Each tab opens `https://muse.ai/` in a distinct named WebView profile.
