@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: MuseAi-Number-5
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "MuseAi-Number-5 An Android/Kotlin starter app with five numbered WebView slots and a separate Group tab—currently local placeholders, not connected AI agents.  Status: Debug build checked locally · No"
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-Number-5"
+url: "https://museaibot.github.io/MuseAi-Number-5/"
+license: MIT
+keywords:
+  - number
+  - 5
+  - muse-ai
+  - museaibot
