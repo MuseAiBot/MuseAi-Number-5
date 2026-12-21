@@ -2,7 +2,7 @@
 
 # MuseAi-Number-5
 
-![Number 5](assets/hero.svg)
+
 > MuseAi-Number-5 An Android/Kotlin starter app with five numbered WebView slots and a separate Group tab—currently local placeholders, not connected AI agents. Status: Debug build checked locally · No release APK · No verified live demo URL · D1 still open
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
